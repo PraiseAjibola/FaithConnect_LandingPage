@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faith Connect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .custom-shapes {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="relative bg-white border-b border-gray-200 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex items-center">
+                        <div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center mr-2">
+                            <span class="text-white text-sm font-bold">♥</span>
+                        </div>
+                        <span class="text-xl font-bold text-gray-900">FAITH<br>CONNECT</span>
+                    </div>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-gray-900">Podcast</a>
+                    <a href="#" class="text-gray-700 hover:text-gray-900">Books</a>
+                    <a href="#" class="text-gray-700 hover:text-gray-900">Events</a>
+                    <a href="#" class="text-yellow-600 font-medium">About Us</a>
+                </div>
+                
+                <!-- Sign Up Button -->
+                <div>
+                    <button class="bg-yellow-500 text-white px-6 py-2 rounded-lg font-medium hover:bg-yellow-600 transition-colors">
+                        Sign Up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen bg-white overflow-hidden">
+        <!-- Background decorative elements -->
+        <div class="absolute inset-0 z-0">
+            <!-- Colored circles that extend beyond section -->
+            <div class="absolute top-4 right-16 w-32 h-32 bg-yellow-400 rounded-full opacity-90"></div>
+            <div class="absolute top-12 left-16 w-6 h-6 bg-blue-400 rounded-full"></div>
+            <div class="absolute bottom-32 left-32 w-8 h-8 bg-green-400 rounded-full"></div>
+            <div class="absolute bottom-40 right-24 w-4 h-4 bg-red-400 rounded-full"></div>
+            <div class="absolute top-32 right-32 w-3 h-3 bg-green-500 rounded-full"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                
+                <!-- Left Content -->
+                <div class="space-y-8">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                        Connecting<br>
+                        Belivers<br>
+                        <span class="text-gray-800">strengthning</span><br>
+                        <span class="text-gray-800">Faith</span>
+                    </h1>
+                    
+                    <!-- Decorative dots -->
+                    <div class="flex space-x-2">
+                        <div class="w-3 h-3 bg-blue-400 rounded-full"></div>
+                        <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                        <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                    </div>
+                </div>
+
+                <!-- Right Image Grid -->
+                <div class="relative">
+                    <!-- This container extends upward with negative margin and higher z-index to overlap nav -->
+                    <div class="relative -mt-32 lg:-mt-40 z-20">
+                        <!-- Image grid with overlapping circular images -->
+                        <div class="grid grid-cols-2 gap-4">
+                            
+                            <!-- Column 1 -->
+                            <div class="space-y-4">
+                                <!-- Orange circle - extends up and OVER the nav area -->
+                                <div class="relative -mt-12">
+                                    <div class="w-32 h-40 bg-yellow-400 rounded-full overflow-hidden">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=200&fit=crop&crop=face" 
+                                             alt="Person 1" class="w-full h-full object-cover">
+                                    </div>
+                                </div>
+                                
+                                <!-- Red circle -->
+                                <div class="w-24 h-32 bg-red-400 rounded-full overflow-hidden ml-4">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=200&fit=crop&crop=face" 
+                                         alt="Person 2" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                            
+                            <!-- Column 2 -->
+                            <div class="space-y-4 mt-8">
+                                <!-- Light blue oval - also extends over nav -->
+                                <div class="relative -mt-8">
+                                    <div class="w-28 h-36 bg-blue-200 rounded-full overflow-hidden">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616c93a5905?w=150&h=200&fit=crop&crop=face" 
+                                             alt="Person 3" class="w-full h-full object-cover">
+                                    </div>
+                                </div>
+                                
+                                <!-- Blue oval -->
+                                <div class="w-24 h-32 bg-blue-600 rounded-full overflow-hidden -ml-2">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=200&fit=crop&crop=face" 
+                                         alt="Person 4" class="w-full h-full object-cover">
+                                </div>
+                                
+                                <!-- Green circle -->
+                                <div class="w-20 h-28 bg-green-400 rounded-full overflow-hidden ml-6">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=200&fit=crop&crop=face" 
+                                         alt="Person 5" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom decorative wave -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16">
+                <path d="M0 120L50 110C100 100 200 80 300 70C400 60 500 60 600 65C700 70 800 80 900 85C1000 90 1100 90 1150 90L1200 90V120H1150C1100 120 1000 120 900 120C800 120 700 120 600 120C500 120 400 120 300 120C200 120 100 120 50 120H0Z" 
+                      fill="#f3f4f6" fill-opacity="0.3"/>
+            </svg>
+        </div>
+    </section>
+</body>
+</html>

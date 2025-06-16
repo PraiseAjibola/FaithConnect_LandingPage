@@ -1,0 +1,328 @@
+<section class="gap-[rem]" id="verse">
+      <h3 class="text-center text-5xl leading-tight">VERSE OF THE DAY</h3>
+      <p class="text-center text-2xl pt-[1em]">
+        John 3:16 "For God so loved the world, that he gave his only <br />
+        begotten Son, that whoever believes in him should not perish <br />
+        but have everlasting life.
+      </p>
+    </section>
+
+    <section class="flex items-center justify-between mx-[6rem] pt-[7rem]" id="podcastSection">
+      <div id="left-child">
+        <h5 class="text-2xl">Stay <span class="font-bold"> connected </span> to</h5>
+        <h1 class="text-6xl pb-3 font-bold">Podcasts <br> that inspire <br> you to grow</h1>
+        <h6 class="text-2xl">
+          we have the best podcast about spritural talks and daily devotionals <br>
+          that you can always listen to on the go
+        </h6>
+      </div>
+
+      <!-- First Under Background -->
+      <div class="w-[16rem] pr-[4rem] h-[13rem] absolute left-[75rem]">
+        <img src="./public/LP2.png" alt="">
+      </div>
+
+      <!-- Second Under Background -->
+      <div>
+        <img class="absolute w-32 right-[27rem] top-[73rem]" src="./public/LP3.png" alt="">
+      </div>
+
+      <!-- Third Under Background -->
+      <div>
+        <img class="w-[10rem] right-[23rem] top-[90rem] absolute" src="./public/LP4.png" alt="">
+      </div>
+      <!-- Third Under Background -->
+      <div>
+        <img class="w-[15rem] right-[20rem] top-[92rem] absolute" src="./public/LP4Background.png" alt="">
+      </div>
+      <!-- Fifth Podcast Black Under Background -->
+      <div>
+        <img class="w-[8rem] right-[10rem] z-10 top-[89rem] absolute" src="./public/LP5.png" alt="">
+      </div>
+      <!-- Sixth Yellow Star Under Background -->
+      <div>
+        <img class="w-[4rem] right-[37rem] z-10 top-[91rem] absolute" src="./public/LP7.png" alt="">
+      </div>
+      <!-- Sixth Yellow Under Background -->
+      <div>
+        <img class="w-[4.4rem] right-[37rem]  top-[91rem] absolute" src="./public/LP7Background.png" alt="">
+      </div>
+      <!-- <div>
+        <img class="w-[10rem] right-[23rem] top-[-4rem] absolute" src="./public/LP4Background.png" alt="">
+      </div> -->
+      <div class="relative" id="right-child">
+        <img class="w-[23rem] pr-[9rem]" src="./public/LP1.png" alt="">
+      </div>
+
+    </section>
+
+
+   <section class="pt-[6rem] pb-[6rem] mx-[6rem] flex justify-center items-center">
+    <!-- PODCAST IMAGE -->
+    <div>
+      <img class="relative" src="./public/podcastbackground.png" alt="">
+    </div>
+    <div>
+      <h2 class="z-10 text-white text-7xl top-[107rem] right-[25rem] absolute text-center">Join our 24hr podcast</h2>
+    </div>
+   </section>
+
+
+
+
+   <section
+   
+      class="ml-[13%] pb-[9rem] mr-[14%] pl-0 flex justify-around items-center"
+      id="sectionAbout"
+      
+    >
+      <div class="max-w-full " id="left-child">
+        <h3 class="text-6xl leading-tight">
+          Read Books that <br /> can change <br>  
+          your <span class="text-gray-600">life</span>
+        </h3>
+      </div>
+
+      <div class="relative w-[29rem] h-[20rem]">
+        <img class="" src="./public/imagebookbackground.png" alt="" />
+
+        <img
+          class="max-w-96 top-12 absolute left-[45%] -translate-x-1/2 z-10 h-[33.3rem]"
+          src="./public/imageabout13editted.PNG"
+          alt=""
+        />
+      </div>
+    </section>
+    <div>
+      <img
+      class="right-0 w-screen absolute z-[-50] top-[245%] h-[75.9%]"
+      src="./public/imagebackgroundBooks - Copy.png"
+      alt=""
+    />
+    </div>
+
+   
+    <div>
+      <img
+        class="absolute left-[22rem] top-[139rem] w-[7rem]"
+        src="./public/booklifegreen.png"
+        alt=""
+      />
+    </div>
+    
+
+    
+    <div>
+      <img
+        class="top-[136rem] w-[25rem] absolute right-[70%]"
+        src="./public/bookcurvesline.png"
+        alt=""
+      />
+    </div>
+
+    
+    <div
+      class="ml-auto absolute pl-12 bottom-30 left-[47rem] top-[143rem] right-[57rem] w-[16rem]"
+    >
+      <img
+        class="ml-auto pl-8 -mr-32 w-[80rem] h-[11rem]"
+        src="./public/image14.png"
+        alt=""
+      />
+    </div>
+
+    
+    <div class="">
+      <img
+        class="w-[6rem] right-[40%] top-[132rem] absolute"
+        src="./public/Ellipse 14.png"
+        alt=""
+      />
+    </div>
+
+
+    <section class="pt-[14rem] m-[4rem]">
+     <div class="flex justify-around items-center gap-[5rem]">
+      <div>
+        <h1 class="text-7xl pb-5">About Us</h1>
+        <p class="text-3xl">At faith connect you grow <br>
+          and connect with fellow <br>
+          belivers.</p>
+      </div>
+      <div>
+        <img class="w-[20rem]" src="./public/AboutImage.png" alt="">
+      </div>
+     </div>
+    </section>
+
+    <section>
+      <div class="flex justify-center gap-[16rem] items-center">
+        <div class="flex flex-col justify-center items-center">
+          <img class="w-[14rem]" src="./public/aboutmusic.png" alt="">
+          <p>Build meaningful <br>
+            relationships with <br>
+            other belivers.</p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <img class="w-[10rem]" src="./public/aboutbooks.png" alt="">
+          <p>Read life-changing <br>
+            books and strengthen <br>
+            your walk with God</p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <img class="w-[10rem]" src="./public/aboutcalendar.png" alt="">
+          <p>Attend event focused <br>
+            on prayer and <br>
+            spritural growth </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-20 mx-[17rem]">
+      <div class="flex justify-between">
+        <div class="flex flex-col">
+          <li class="flex flex-col gap-4">
+            <a class="text-2xl font-bold" href="">QUICK LINKS</a>
+            <a class="font-bold" href="">Podcast</a>
+            <a class="font-bold" href="faithBooks.html">Books</a>
+            <a class="font-bold" href="">Quotes</a>
+            <a class="font-bold" href="">Events</a>
+          </li>
+        </div>
+        <div>
+          <img class="w-36" src="./public/faithconnectLogo.png" alt="" />
+          <span>Redemption City</span>
+        </div>
+      </div>
+    </section>
+
+    
+    <section>
+      <div class="flex justify-center items-center">
+        <div>
+          <img class="w-[2rem]" src="./public/copywright.png" alt="">
+          <img class="absolute z-10 top-[224.3rem] left-[38.1rem] w-[1rem]" src="./public/copywrighttext.png" alt="">
+        </div>
+        <p class="text-3xl font-bold">2025 Faith Connect</p>
+      </div>
+    </section>
+
+
+
+
+
+
+
+        <!-- COLOR YELLOW -->
+
+    <div>
+      <img
+        class="relative left-[67rem] top-[-7.3rem] w-[2rem]"
+        src="./public/color1.png"
+        alt=""
+      />
+    </div>
+    <!-- COLOR GREEN -->
+
+    <div>
+      <img
+        class="absolute w-[2rem] left-[91rem] top-[30rem]"
+        src="./public/color2green.png"
+        alt=""
+      />
+    </div>
+    <!-- COLOR RED -->
+
+    <div>
+      <img
+        class="absolute w-[2rem] left-[57rem] top-[33rem]"
+        src="./public/color3red.png"
+        alt=""
+      />
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <!-- Second Under Background -->
+      <div>
+        <img class="absolute lg:w-32 lg:right-[27rem] lg:top-[73rem]" src="./public/LP3.png" alt="">
+      </div>
+
+      <!-- Third Under Background -->
+      <div>
+        <img class="lg:w-[10rem] lg:right-[23rem] lg:top-[90rem] absolute" src="./public/LP4.png" alt="">
+      </div>
+      <!-- Third Under Background -->
+      <div>
+        <img class="lg:w-[15rem] lg:right-[20rem] lg:top-[92rem] absolute" src="./public/LP4Background.png" alt="">
+      </div>
+      <!-- Fifth Podcast Black Under Background -->
+      <div>
+        <img class="lg:w-[8rem] lg:right-[10rem] z-10 lg:top-[89rem] absolute" src="./public/LP5.png" alt="">
+      </div>
+      <!-- Sixth Yellow Star Under Background -->
+      <div>
+        <img class="lg:w-[4rem] lg:right-[37rem] z-10 lg:top-[91rem] absolute" src="./public/LP7.png" alt="">
+      </div>
+      <!-- Sixth Yellow Under Background -->
+      <div>
+        <img class="lg:w-[4.4rem] lg:right-[37rem]  lg:top-[91rem] absolute" src="./public/LP7Background.png" alt="">
+      </div>
+      <!-- <div>
+        <img class="w-[10rem] right-[23rem] top-[-4rem] absolute" src="./public/LP4Background.png" alt="">
+      </div> -->
+      <div class="relative" id="right-child">
+        <img class="lg:w-[23rem] pr-[9rem]" src="./public/LP1.png" alt="">
+      </div>
+
+
+
+
+      THE PODCAST SESSION
+      <!-- This is the third section -->
+      <section class="flex lg:items-center justify-between pt-[2rem] lg:justify-between lg:mx-[6rem] lg:pt-[7rem]" id="podcastSection">
+      <div id="left-child">
+        <p class="lg:text-2xl text-sm">Stay <span class="font-bold text-sm"> connected </span> to</p>
+        <p class="lg:text-6xl w-[10rem] text-2xl pb-3 font-bold">Podcasts <br> that inspire you to grow<p>
+        <h6 class="lg:text-2xl text-sm w-[10rem]">
+          we have the best podcast about spritural talks and daily devotionals
+          that you can always listen to on the go
+        </h6>
+      </div>
+
+      <!-- First Under Background -->
+      <!-- <div class="lg:w-[16rem] lg:pr-[4rem] w-32 lg:h-[13rem] absolute lg:left-[75rem]">
+        <img src="./public/LP2.png" alt="">
+      </div> -->
+       <!-- Second Under Background -->
+      <!-- <div>
+        <img class="absolute w-12 lg:w-32 lg:right-[27rem] lg:top-[73rem]" src="./public/LP3.png" alt="">
+      </div> -->
+      <!-- Third Under Background -->
+      <!-- <div>
+        <img class="lg:w-[10rem] w-12 lg:right-[23rem] lg:top-[90rem] absolute" src="./public/LP4.png" alt="">
+      </div> -->
+      <!-- Third Under Background -->
+      <!-- <div>
+        <img class="lg:w-[15rem] lg:right-[20rem] lg:top-[92rem] absolute" src="./public/LP4Background.png" alt="">
+      </div> -->
+      <!-- Fifth Podcast Black Under Background -->
+      <!-- <div>
+        <img class="lg:w-[8rem] lg:right-[10rem] z-10 lg:top-[89rem] absolute" src="./public/LP5.png" alt="">
+      </div> -->
+      <div class="relative" id="right-child">
+        <img class="lg:w-[23rem] pr-4 w-[8rem] lg:pr-[9rem]" src="./public/LP1.png" alt="">
+      </div>

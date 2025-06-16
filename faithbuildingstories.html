@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              outfit: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-outfit">
+    <section>
+      <h1 class="text-2xl text-bold pb-5 my-[2rem] mx-[5rem]">Faith Building Stories</h1>
+
+      <div class="flex gap-3 mx-[5rem]">
+        <img class="w-32 pb-2" src="./public/image27.png" alt="" srcset="" /> 
+        100 Prayer Points, Volume 4 by <br> <span class=" text-bold">E.A. Adeboye</span>
+      </div>
+      <div class="mx-[5rem] pt-5 gap-3 flex">
+        <img class="w-32" src="./public/image28.png" alt="" />
+        Soar by T. D. <span class=" text-bold">Jakes</span>
+      </div>
+    </section>
+  </body>
+</html>
