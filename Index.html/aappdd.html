@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AboutDashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind Config to Add Outfit Font -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              outfit: ["Platypi", "sans-serif"],
+            },
+            textShadow: {
+              sm: '1px 1px 2px rgba(0, 0, 0, 0.5)',
+              DEFAULT: '2px 2px 4px rgba(0, 0, 0, 0.5)',
+              lg: '3px 3px 6px rgba(0, 0, 0, 0.7)',
+            },
+          },
+        },
+        plugins: [
+          function ({ addUtilities }) {
+            addUtilities({
+              '.text-shadow-sm': {
+                'text-shadow': '1px 1px 2px rgba(0, 0, 0, 0.5)',
+              },
+              '.text-shadow': {
+                'text-shadow': '2px 2px 4px rgba(0, 0, 0, 0.5)',
+              },
+              '.text-shadow-lg': {
+                'text-shadow': '3px 3px 6px rgba(0, 0, 0, 0.7)',
+              },
+              '.text-shadow-none': {
+                'text-shadow': 'none',
+              },
+            });
+          }
+        ],
+      };
+    </script>
+    
+  </head>
+  <body class="font-Platypi bg-gray-200 h-screen overflow-hidden">
+    <div class="flex h-screen border border-transparent shadow-2xl m-2 rounded-lg">
+        <aside class="bg-white border-r border-gray-200 flex-shrink-0 p-4 w-56">
+            <div class="flex justify-between items-center mb-6">
+                <img class="object-contain w-24" src="/public/faithconnectLogo.png" alt="">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 12h16"/><path d="M4 18h16"/><path d="M4 6h16"/></svg>
+            </div>
+            <div class="space-y-3">
+                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-icon lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <p class="text-sm">Home</p>
+                </div>
+                <div class="flex items-center gap-3 p-2 rounded-lg bg-blue-50 border-l-4 border-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-podcast-icon lucide-podcast"><path d="M16.85 18.58a9 9 0 1 0-9.7 0"/><path d="M8 14a5 5 0 1 1 8 0"/><circle cx="12" cy="11" r="1"/><path d="M13 17a1 1 0 1 0-2 0l.5 4.5a.5.5 0 1 0 1 0Z"/></svg>
+                    <p class="text-blue-600 font-medium text-sm">Podcast</p>
+                </div>
+                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-library-big-icon lucide-library-big"><rect width="8" height="18" x="3" y="3" rx="1"/><path d="M7 3v18"/><path d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"/></svg>
+                    <p class="text-sm">Books</p>
+                </div>
+                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-library-big-icon lucide-library-big"><rect width="8" height="18" x="3" y="3" rx="1"/><path d="M7 3v18"/><path d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"/></svg>
+                    <p class="text-sm">Events</p>
+                </div>
+                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-icon lucide-user-round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+                    <p class="text-sm">Profile</p>
+                </div>
+            </div>
+        </aside>
+     <main class="flex-1 bg-gray-50 overflow-hidden">
+       <header class="bg-white px-4 py-3 border border-gray-200">
+        <section class="flex justify-between items-center max-w-full" id="welcome">
+        <div>
+          <h1 class="font-bold animate-keytypewriter font-mono overflow-hidden whitespace-nowrap text-3xl">Podcast</h1>
+        </div>
+        <div class="flex gap-2 items-center">
+          <img
+            class="w-8 object-contain"
+            src="/public/notificationbell.png"
+            alt=""
+          />
+          <div class="flex gap-2 items-center">
+            <img
+              class="w-8 object-contain"
+              src="/public/fulimage.png"
+              alt=""
+            />
+            <div class="border border-transparent bg-white">
+              <h1 class="text-xs">Adinoyi Faithful</h1>
+              <p class="text-xs">adinoyifaithful@gmail.com</p>
+            </div>
+          </div>
+        </div>
+       </section>
+       </header>
+
+      <section class="relative h-32">
+        <div class="relative flex items-center h-full">
+            <img class="w-full h-full object-cover shadow-lg" src="/public/podcastbackground.png" alt="">
+            <h1 class="absolute inset-0 flex justify-center font-mono font-outfit items-center text-white text-2xl font-bold">Join our 24hr podcast</h1>
+        </div>
+      </section>
+      
+      <section class="flex gap-4 p-4 h-full overflow-hidden">
+        <div class="flex-1 max-w-2xl">
+            <div class="mb-4">
+              <div class="flex gap-4 bg-white w-72 rounded-full py-2 px-4 shadow-lg mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                  <input type="text" placeholder="Search Podcast" class="outline-none flex-1 text-sm">
+              </div>
+              <span class="font-bold text-lg font-mono">RECENTLY PLAYED</span>
+              <div class="flex justify-between items-center my-3">
+                <img class="object-contain h-4" src="/public/slider.png" alt="">
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/holyPost.png" alt="">
+                    <p class="text-xs font-bold mt-1">Holy Post Podcast</p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/yDPrayer.png" alt="">
+                    <p class="text-xs font-bold mt-1">Your Daily Prayer</p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/sif.png" alt="">
+                    <p class="text-xs font-bold mt-1">Stepping in Faith</p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/HearJes.png" alt="">
+                    <p class="text-xs font-bold mt-1">Hearing Jesus</p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/acp.png" alt="">
+                    <p class="text-xs font-bold mt-1">My Everyday Worship</p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/rll.png" alt="">
+                    <p class="text-xs font-bold mt-1">Real Life Loading</p>
+                </div>
+                <img class="object-contain h-4 rotate-180" src="/public/slider.png" alt="">
+              </div>
+            </div>
+           <div class="mb-4">
+             <span class="font-bold text-lg mb-3 block">MOST POPULAR</span>
+           <div class="flex gap-4">
+             <div class="flex flex-col gap-3">
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/steppingimagepodcastedditted.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">What God joined tag...</span>
+                        <p class="text-xs text-gray-600">Stepping in faith</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/biblepodcastimageedditted.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">How did the new test...</span>
+                        <p class="text-xs text-gray-600">Bible project</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/adeboyeimage.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">Praise As a Weapon....</span>
+                        <p class="text-xs text-gray-600">E.A Adeboye</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+            </div>
+            <div class="flex flex-col gap-3">
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/kelvinimage.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">What God joined tag...</span>
+                        <p class="text-xs text-gray-600">Stepping in faith</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/jpycemeyerimage.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">Enjoying Everyday Life</span>
+                        <p class="text-xs text-gray-600">Joyce Meyer</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+                <div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+                    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/irenimage.png" alt="">
+                    <div class="flex-1">
+                        <span class="text-xs font-bold block">The wind, The Earth...</span>
+                        <p class="text-xs text-gray-600">Emmanuel iren</p>
+                    </div>
+                    <img class="w-4" src="/public/playimage.png" alt="">
+                </div>
+           </div>
+            </div>
+           </div>
+        </div>
+        <div class="w-80 bg-white border border-transparent shadow-2xl rounded-2xl p-4 h-fit">
+            <h1 class="font-bold text-lg mb-4">TOP PODCASTS</h1>
+            <div class="flex items-center justify-between py-3">
+                <div class="flex items-center gap-3">
+                    <img class="object-contain w-12" src="/public/roundedjoyce.png" alt="Image Of Joyce Meyer">
+                    <div>
+                        <h2 class="underline text-sm font-semibold">Joyce Meyer</h2>
+                        <p class="text-xs text-gray-600">2,045 followers</p>
+                    </div>
+                </div>
+                <div class="bg-blue-400 px-3 py-1 rounded-2xl">
+                    <p class="text-xs text-white">Follow</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between py-3">
+                <div class="flex items-center gap-3">
+                    <img class="object-contain w-12" src="/public/daddyGO.png" alt="Image Of P. Adeboye">
+                    <div>
+                        <h2 class="underline text-sm font-semibold">P. Adeboye</h2>
+                        <p class="text-xs text-gray-600">2,045 followers</p>
+                    </div>
+                </div>
+                <div class="bg-blue-700 px-3 py-1 rounded-2xl">
+                    <p class="text-xs text-white">Following</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between py-3">
+                <div class="flex items-center gap-3">
+                    <img class="object-contain w-12" src="/public/PIren.png" alt="Image Of Emmanuel Iren">
+                    <div>
+                        <h2 class="underline text-sm font-semibold">Emmanuel Iren</h2>
+                        <p class="text-xs text-gray-600">2,045 followers</p>
+                    </div>
+                </div>
+                <div class="bg-blue-400 px-3 py-1 rounded-2xl">
+                    <p class="text-xs text-white">Follow</p>
+                </div>
+            </div>
+
+            <img src="/public/dashpodcastimage.png" alt="" class="w-full mt-4 rounded-lg">
+        </div>
+      </section>
+     </main>
+    </div>
+  </body>
+</html>

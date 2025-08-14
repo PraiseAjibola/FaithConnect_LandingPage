@@ -1,0 +1,168 @@
+Here are the specific changes you need to make to your original code to achieve the screen-fitting layout:
+
+## 1. Body and Container Changes
+```html
+<!-- Change this: -->
+<body class="font-Platypi bg-gray-200">
+<div class="flex min-h-sreen border border-transparent shadow-2xl h-full m-5 rounded-lg">
+
+<!-- To this: -->
+<body class="font-Platypi bg-gray-200 h-screen overflow-hidden">
+<div class="flex h-screen border border-transparent shadow-2xl m-2 rounded-lg">
+```
+
+## 2. Sidebar Changes
+```html
+<!-- Change this: -->
+<aside class="bg-white border-r border-gray-200 flex-shrink-0 p-6 w-64">
+<div class="flex justify-between items-center mb-8">
+    <img class="object-contain w-32" src="/public/faithconnectLogo.png" alt="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"...
+
+<!-- To this: -->
+<aside class="bg-white border-r border-gray-200 flex-shrink-0 p-4 w-56">
+<div class="flex justify-between items-center mb-6">
+    <img class="object-contain w-24" src="/public/faithconnectLogo.png" alt="">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"...
+```
+
+```html
+<!-- Change navigation spacing: -->
+<div class="space-y-6">
+<!-- To: -->
+<div class="space-y-3">
+
+<!-- And change each nav item: -->
+<div class="flex items-center gap-4 p-3 rounded-lg hover:bg-gray-50 cursor-pointer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"...
+    <p>Home</p>
+<!-- To: -->
+<div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 cursor-pointer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"...
+    <p class="text-sm">Home</p>
+```
+
+## 3. Main Content Container
+```html
+<!-- Change this: -->
+<main class="flex-1 bg-gray-50">
+
+<!-- To this: -->
+<main class="flex-1 bg-gray-50 overflow-hidden">
+```
+
+## 4. Header Changes
+```html
+<!-- Change this: -->
+<header class="bg-white px-8 py-5 border border-gray-200">
+    <section class="flex justify-between w-[75.69vw] mx-auto px-9 max-w-7xl" id="welcome">
+        <h1 class="font-bold animate-keytypewriter font-mono overflow-hidden whitespace-nowrap text-[65px]">Podcast</h1>
+        <img class="w-12 object-contain" src="/public/notificationbell.png" alt="" />
+
+<!-- To this: -->
+<header class="bg-white px-4 py-3 border border-gray-200">
+    <section class="flex justify-between items-center max-w-full" id="welcome">
+        <h1 class="font-bold animate-keytypewriter font-mono overflow-hidden whitespace-nowrap text-3xl">Podcast</h1>
+        <img class="w-8 object-contain" src="/public/notificationbell.png" alt="" />
+```
+
+## 5. Hero Section Changes
+```html
+<!-- Change this: -->
+<section>
+    <div class="relativeflex items-center">
+        <img class="mx-5 w-[80rem] shadow-lg max-w-full mx-auto px-4 h-[2%] object-contain relative" src="/public/podcastbackground.png" alt="">
+        <h1 class="absolute flex leading-tight justify-center font-mono font-outfit items-center text-white left-[33%] text-7xl top-[30%] ">Join our 24hr podcast</h1>
+    </div>
+</section>
+
+<!-- To this: -->
+<section class="relative h-32">
+    <div class="relative flex items-center h-full">
+        <img class="w-full h-full object-cover shadow-lg" src="/public/podcastbackground.png" alt="">
+        <h1 class="absolute inset-0 flex justify-center font-mono font-outfit items-center text-white text-2xl font-bold">Join our 24hr podcast</h1>
+    </div>
+</section>
+```
+
+## 6. Main Content Section
+```html
+<!-- Change this: -->
+<section class="flex max-w-7xl mx-auto gap-[13rem]">
+    <div class="w-[45.46vw]">
+
+<!-- To this: -->
+<section class="flex gap-4 p-4 h-full overflow-hidden">
+    <div class="flex-1 max-w-2xl">
+```
+
+## 7. Search Bar Changes
+```html
+<!-- Change this: -->
+<div class="flex gap-6 bg-white w-[25.23vw] rounded-full py-[8px] px-[18px] shadow-lg">
+    <input type="text" placeholder="Search Podcast">
+
+<!-- To this: -->
+<div class="flex gap-4 bg-white w-72 rounded-full py-2 px-4 shadow-lg mb-3">
+    <input type="text" placeholder="Search Podcast" class="outline-none flex-1 text-sm">
+```
+
+## 8. Recently Played Section
+```html
+<!-- Change text size: -->
+<span class="font-bold text-2xl font-mono flex p-4">RECENTLY PLAYED</span>
+<!-- To: -->
+<span class="font-bold text-lg font-mono">RECENTLY PLAYED</span>
+
+<!-- Change podcast thumbnails: -->
+<img class="object-contain w-[92px] bg-gray-200 hover:w-[10rem] " src="/public/holyPost.png" alt="">
+<p class="text-[13px] text-bold">Holy Post Podcast</p>
+<!-- To: -->
+<img class="object-contain w-16 bg-gray-200 hover:w-20 transition-all" src="/public/holyPost.png" alt="">
+<p class="text-xs font-bold mt-1">Holy Post Podcast</p>
+```
+
+## 9. Most Popular Section Cards
+```html
+<!-- Change this: -->
+<div class="flex pr-[10px] gap-2 bg-white h-20 w-fit rounded-2xl items-center">
+    <img class=" h-full rounded-tl-2xl rounded-bl-2xl object-contain" src="/public/steppingimagepodcastedditted.png" alt="">
+    <div>
+        <span class="text-[14px] font-bold">What God joined tag...</span>
+        <p class="text-[10px]">Stepping in faith</p>
+    </div>
+    <img class="w-[20px]" src="/public/playimage.png" alt="">
+</div>
+
+<!-- To this: -->
+<div class="flex pr-2 gap-2 bg-white h-16 w-64 rounded-2xl items-center">
+    <img class="h-full w-16 rounded-tl-2xl rounded-bl-2xl object-cover" src="/public/steppingimagepodcastedditted.png" alt="">
+    <div class="flex-1">
+        <span class="text-xs font-bold block">What God joined tag...</span>
+        <p class="text-xs text-gray-600">Stepping in faith</p>
+    </div>
+    <img class="w-4" src="/public/playimage.png" alt="">
+</div>
+```
+
+## 10. Right Sidebar Changes
+```html
+<!-- Change this: -->
+<div class="w-[23.85vw] border border-transparent shadow-2xl rounded-2xl h-full mb-10 py-[23px] px-[18px]">
+    <h1 class="font-bold">TOP PODCASTS</h1>
+
+<!-- To this: -->
+<div class="w-80 bg-white border border-transparent shadow-2xl rounded-2xl p-4 h-fit">
+    <h1 class="font-bold text-lg mb-4">TOP PODCASTS</h1>
+```
+
+## Summary of Key Changes:
+1. **Remove viewport width units** (`vw`) - they don't account for sidebar
+2. **Add screen height constraints** (`h-screen`, `overflow-hidden`)
+3. **Reduce all font sizes** (text-3xl instead of text-[65px])
+4. **Minimize spacing** (p-4 instead of p-6, gap-4 instead of gap-[13rem])
+5. **Use fixed widths** (w-80, w-72) instead of viewport units
+6. **Add proper flexbox** (`flex-1`, `max-w-2xl`)
+7. **Reduce margins** (m-2 instead of m-5)
+
+These changes will make your dashboard fit perfectly on screen without any scrolling!

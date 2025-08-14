@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faith Blog Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto p-4 max-w-6xl">
+        <!-- Header Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Main Quote Card -->
+            <div class="lg:col-span-2 bg-gradient-to-r from-yellow-300 to-yellow-400 rounded-2xl p-8 relative overflow-hidden">
+                <div class="relative z-10">
+                    <h1 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4 leading-tight">
+                        A digital altar where stories, lessons, and reflections are laid down not for likes, but for legacy.
+                    </h1>
+                </div>
+                <div class="absolute right-4 top-4">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b332c363?w=120&h=120&fit=crop&crop=face" 
+                         alt="Author" class="w-24 h-24 rounded-full object-cover border-4 border-white shadow-lg">
+                </div>
+                <div class="absolute bottom-4 right-4">
+                    <div class="w-16 h-16 bg-blue-200 rounded-full flex items-center justify-center">
+                        <i class="fas fa-chart-bar text-blue-600 text-xl"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl p-6 shadow-sm">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <div class="text-3xl font-bold text-gray-800">259</div>
+                            <div class="text-sm text-gray-600">Articles Released</div>
+                        </div>
+                        <div class="text-gray-400">
+                            <i class="fas fa-list text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-sm">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <div class="text-3xl font-bold text-gray-800">25</div>
+                            <div class="text-sm text-gray-600">Pending Articles</div>
+                        </div>
+                        <div class="text-gray-400">
+                            <i class="fas fa-clock text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-sm">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <div class="text-3xl font-bold text-gray-800">198</div>
+                            <div class="text-sm text-gray-600">Articles Read</div>
+                        </div>
+                        <div class="text-gray-400">
+                            <i class="fas fa-book-open text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Top Articles Section -->
+            <div class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-sm">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-xl font-semibold text-gray-800">Top articles</h2>
+                    <div class="flex items-center text-gray-500">
+                        <i class="fas fa-calendar-alt mr-2"></i>
+                        <span class="text-sm">June</span>
+                        <i class="fas fa-chevron-down ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="relative mb-6">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <i class="fas fa-search text-gray-400"></i>
+                    </div>
+                    <input type="text" placeholder="Search Blogs" 
+                           class="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                </div>
+
+                <!-- Articles List -->
+                <div class="space-y-4">
+                    <!-- Article 1 -->
+                    <div class="flex items-center space-x-4 p-4 hover:bg-gray-50 rounded-xl transition-colors">
+                        <div class="text-gray-400 font-medium text-sm w-8">01</div>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" 
+                             alt="Article" class="w-12 h-12 rounded-lg object-cover">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-800">From Darkness to light</h3>
+                            <p class="text-sm text-gray-600">A powerful journey of faith in Christ</p>
+                            <div class="flex items-center space-x-4 mt-1">
+                                <span class="text-xs text-gray-500">5 min read</span>
+                                <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Faith</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <i class="fas fa-eye mr-1"></i>
+                                <span>2.5k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-thumbs-up mr-1"></i>
+                                <span>1.7k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-comment mr-1"></i>
+                                <span>50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 2 -->
+                    <div class="flex items-center space-x-4 p-4 hover:bg-gray-50 rounded-xl transition-colors">
+                        <div class="text-gray-400 font-medium text-sm w-8">02</div>
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" 
+                             alt="Article" class="w-12 h-12 rounded-lg object-cover">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-800">A New Beginning</h3>
+                            <p class="text-sm text-gray-600">Witness how faith can transform lives</p>
+                            <div class="flex items-center space-x-4 mt-1">
+                                <span class="text-xs text-gray-500">5 min read</span>
+                                <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Hope</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <i class="fas fa-eye mr-1"></i>
+                                <span>3.2k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-thumbs-up mr-1"></i>
+                                <span>2.1k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-comment mr-1"></i>
+                                <span>100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 3 -->
+                    <div class="flex items-center space-x-4 p-4 hover:bg-gray-50 rounded-xl transition-colors">
+                        <div class="text-gray-400 font-medium text-sm w-8">03</div>
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&crop=face" 
+                             alt="Article" class="w-12 h-12 rounded-lg object-cover">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-800">Finding Freedom in faith</h3>
+                            <p class="text-sm text-gray-600">Explore stories of redemption</p>
+                            <div class="flex items-center space-x-4 mt-1">
+                                <span class="text-xs text-gray-500">5 min read</span>
+                                <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Change</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <i class="fas fa-eye mr-1"></i>
+                                <span>3.8k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-thumbs-up mr-1"></i>
+                                <span>1.2k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-comment mr-1"></i>
+                                <span>250</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 4 -->
+                    <div class="flex items-center space-x-4 p-4 hover:bg-gray-50 rounded-xl transition-colors">
+                        <div class="text-gray-400 font-medium text-sm w-8">04</div>
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop&crop=face" 
+                             alt="Article" class="w-12 h-12 rounded-lg object-cover">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-800">The call to Christian unity</h3>
+                            <p class="text-sm text-gray-600">United in Christ: Spirit-driven unity</p>
+                            <div class="flex items-center space-x-4 mt-1">
+                                <span class="text-xs text-gray-500">5 min read</span>
+                                <span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded">Unity</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <i class="fas fa-eye mr-1"></i>
+                                <span>4.3k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-thumbs-up mr-1"></i>
+                                <span>3.4k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-comment mr-1"></i>
+                                <span>76</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Today's Article Section -->
+            <div class="bg-gradient-to-b from-yellow-300 to-yellow-400 rounded-2xl p-6 shadow-sm">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-xl font-semibold text-gray-800">Today's Article</h2>
+                    <div class="flex items-center text-gray-700">
+                        <i class="fas fa-calendar-alt mr-2"></i>
+                        <span class="text-sm">June</span>
+                        <i class="fas fa-chevron-down ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- Calendar Grid -->
+                <div class="grid grid-cols-7 gap-1 mb-6">
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">S</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">M</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">T</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">W</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">T</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">F</div>
+                    <div class="text-center text-sm font-medium text-gray-700 py-2">S</div>
+                    
+                    <div class="text-center text-sm py-2 text-gray-600">8</div>
+                    <div class="text-center text-sm py-2 text-gray-600">9</div>
+                    <div class="text-center text-sm py-2 text-gray-600">10</div>
+                    <div class="text-center text-sm py-2 bg-yellow-500 text-white rounded-full w-8 h-8 flex items-center justify-center mx-auto font-medium">11</div>
+                    <div class="text-center text-sm py-2 text-gray-600">12</div>
+                    <div class="text-center text-sm py-2 text-gray-600">13</div>
+                    <div class="text-center text-sm py-2 text-gray-600">14</div>
+                </div>
+
+                <!-- Today's Articles -->
+                <div class="space-y-4">
+                    <!-- Article 1 -->
+                    <div class="bg-white bg-opacity-50 rounded-xl p-4">
+                        <div class="text-sm text-gray-700 mb-1">12:30</div>
+                        <h3 class="font-semibold text-gray-800 mb-1">From Darkness to light</h3>
+                        <p class="text-sm text-gray-600 mb-2">A powerful journey of faith in Christ</p>
+                        <div class="text-xs text-gray-600">
+                            Assigned by <span class="font-medium">Jenifer</span>
+                        </div>
+                    </div>
+
+                    <!-- Article 2 -->
+                    <div class="bg-white bg-opacity-50 rounded-xl p-4">
+                        <div class="text-sm text-gray-700 mb-1">11:30</div>
+                        <h3 class="font-semibold text-gray-800 mb-1">A New Beginning</h3>
+                        <p class="text-sm text-gray-600 mb-2">Witness how faith can transform lives</p>
+                        <div class="text-xs text-gray-600">
+                            Assigned by <span class="font-medium">Alexandra</span>
+                        </div>
+                    </div>
+
+                    <!-- Article 3 -->
+                    <div class="bg-white bg-opacity-50 rounded-xl p-4">
+                        <div class="text-sm text-gray-700 mb-1">10:30</div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Finding Freedom in Faith</h3>
+                        <p class="text-sm text-gray-600 mb-2">Explore stories of redemption</p>
+                        <div class="text-xs text-gray-600">
+                            Assigned by <span class="font-medium">Matthew</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

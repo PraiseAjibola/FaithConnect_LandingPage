@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FaithLandingPt</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              outfit: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-outfit">
+    <!-- NAVBAR -->
+     <div class=" z-50 relative lg:top-[%] px-4 sm:px-8 md:px-16 lg:px-32 xl:px-60 py-4" id="aboutNav">
+    <!-- Hidden checkbox for mobile menu toggle -->
+    <input type="checkbox" id="mobile-menu-toggle" class="hidden peer" />
+    
+    <!-- Main navigation bar -->
+    <div class="flex max-w-7xl mx-auto px-7 justify-between items-center" id="aboutNavContent">
+      <!-- Logo -->
+      <div class="flex justify-center sm:justify-start">
+        <img
+          src="/public/faithconnectLogo.png"
+          alt="Faith Connect Logo"
+          class="w-24 sm:w-28 md:w-32"
+        />
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden md:flex space-x-4 lg:space-x-8 text-center">
+        <div class="flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-8 lg:gap-12 text-base sm:text-lg md:text-xl lg:text-xl">
+          <a href="podcast.html" class="hover:underline transition-all duration-200">Podcast</a>
+          <a href="updatedbooks.html" class="hover:underline transition-all duration-200">Books</a>
+          <a href="#" class="hover:underline transition-all duration-200">Quotes</a>
+          <a href="#" class="hover:underline transition-all duration-200">Events</a>
+          <a href="faithAbout.html" class="underline font-medium">About us</a>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Toggle (Hamburger) -->
+      <div class="md:hidden">
+        <label for="mobile-menu-toggle" class="cursor-pointer text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </label>
+      </div>
+    </div>
+    
+
+    <!-- Mobile Navigation Menu (appears below the main nav bar) -->
+    <div class="md:hidden border-t border-gray-200 hidden peer-checked:block mt-4">
+      <div class="px-2 pt-2 pb-3 space-y-4 sm:px-3">
+        <a href="#" class="block px-3 py-2 text-base font-medium hover:underline hover:text-gray-600">Podcast</a>
+        <a href="faithBooks.html" class="block px-3 py-2 text-base font-medium hover:underline hover:text-gray-600">Books</a>
+        <a href="#" class="block px-3 py-2 text-base font-medium hover:underline hover:text-gray-600">Quotes</a>
+        <a href="#" class="block px-3 py-2 text-base font-medium hover:underline hover:text-gray-600">Events</a>
+        <a href="faithAbout.html" class="block px-3 py-2 text-base font-medium hover:underline hover:text-gray-600">About us</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+    <!-- PRAISE BACKGROUND IMAGE -->
+
+    <div>
+      <img
+        class="hidden md:block lg:top-[-10rem] lg:right-[22%] md:w-[70%] md:top-[70%] absolute lg:w-[70rem]"
+        src="/public/praise.png"
+        alt=""
+      />
+    </div>
+
+    <!-- HERO SECTION -->
+      <!-- COLOR YELLOW -->
+
+    <div class="hidden lg:block">
+      <img
+        class="relative left-[67rem] top-[-7.3rem] w-[2rem]"
+        src="/public/color1.png"
+        alt=""
+      />
+    </div>
+    <!-- COLOR GREEN -->
+
+    <div class="hidden lg:block">
+      <img
+        class="absolute w-[2rem] left-[91rem] top-[30rem]"
+        src="/public/color2green.png"
+        alt=""
+      />
+    </div>
+    <!-- COLOR RED -->
+
+    <div class="hidden lg:block">
+      <img
+        class="absolute w-[2rem] left-[57rem] top-[33rem]"
+        src="/public/color3red.png"
+        alt=""
+      />
+    </div>
+
+
+    <!-- <div class="flex absolute left-[30rem] top-[30rem] space-x-8">
+      <div class="w-3 h-3 bg-blue-400 rounded-full"></div>
+      <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+      <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+    </div>
+    <div class="absolute left-[10rem] space-x-[20rem]">
+      <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+      <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+    </div> -->
+
+    <!-- First Section -->
+    <section class="md:flex lg:max-h-96 lg:min-h-screen">
+      <div class="lg:text-6xl sm:text-center sm:text-5xl lg:container pb-10 text-center sm:text-start max-w-full mx-auto px-4 text-4xl lg:mx-auto lg:py-10">
+        <h1 class=" font-bold leading-tight">
+          Connecting<br />Believers<br />strengthening<br />Faith
+        </h1>
+      </div>
+
+      <div class="lg:h-full text-center gap-4 max-w-2xl mx-auto px-4 lg:absolute lg:-top-24 lg:right-0 flex lg:gap-4 lg:pr-[1rem] lg:pr-[6rem]">
+        <div class="lg:h-[59rem] lg:w-[8rem] flex flex-col lg:pt-[13rem]">
+          <img
+            src="/public/M1.png"
+            alt=""
+            class="lg:h-full lg:w-full object-contain transition-300 ease-in-out hover:scale-110"
+          />
+          <img
+            src="/public/M2.png"
+            alt=""
+            class="lg:h-[90rem] lg:max-w-full object-contain transition-300 ease-in-out hover:scale-110"
+          />
+          
+          
+        </div>
+
+        <div class="lg:h-[61rem] lg:w-[8rem] flex-col">
+          <img
+            src="/public/homeHero6.png"
+            alt=""
+            class="lg:pt-[6rem] lg:top-[2rem] w-full object-contain transition-300 ease-in-out hover:scale-110"
+          />
+          <img
+            src="/public/M3.png"
+            alt=""
+            class="lg:h-[34.9em] lg:pt-[-5rem] lg:w-[9rem] object-contain transition-300 ease-in-out hover:scale-110"
+          />
+        </div>
+
+        <div class="lg:h-[63rem] h-[38rem] lg:w-[8rem] flex flex-col lg:pt-[10rem] gap-2">
+          <img
+            src="/public/M4.png"
+            alt=""
+            class="lg:h-full lg:w-full object-contain lg:pt-[2.5rem] transition-300 ease-in-out hover:scale-110"
+          />
+          <img
+            src="/public/M5.png"
+            alt=""
+            class="lg:h-[90rem] lg:max-w-full object-contain transition-300 ease-in-out hover:scale-110"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- The second section -->
+     
+    <section class="py-8 sm:py-12 md:py-16 lg:py-20 px-4 sm:px-6 md:px-8 lg:px-12" id="verse">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex justify-center items-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 md:mb-10">
+          <div class="w-8 sm:w-12 md:w-16 lg:w-20 h-0.5 bg-black"></div>
+          <h3 class="text-center text-sm sm:text-lg md:text-xl lg:text-2xl bg-clip-text text-transparent tracking-widest sm:tracking-[0.5rem] md:tracking-[1rem] lg:tracking-[1.4rem] bg-gradient-to-r from-[#E74753] to-[#254C9B] font-bold whitespace-nowrap">
+            VERSE OF THE DAY
+          </h3>
+          <div class="w-8 sm:w-12 md:w-16 lg:w-20 h-0.5 bg-black"></div>
+        </div>
+        
+        <!-- Verse text -->
+        <div class="text-center max-w-4xl mx-auto">
+          <p class="text-xs sm:text-base md:text-lg lg:text-2xl leading-relaxed">
+            <span class="font-semibold">John 3:16</span> "For God so loved the world, that he gave his only begotten Son, that whoever believes in him should not perish but have everlasting life."
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- <section class="w-full pt-[4rem] lg:pt-[6rem] pb-[2rem]">
+      <div class="w-full overflow-hidden">
+        <img class="w-full h-auto object-cover max-h-96 md:max-h-[500px] lg:max-h-[980px]" src="/public/podcast.png" alt="Podcast Hero Image" />
+      </div>
+    </section> -->
+
+
+    <section class="md:flex relative text-center lg:text-start lg:justify-between lg:pt-[15rem]  pb-[7rem] px-6 lg:max-w-7xl lg:mx-auto lg:px-5">
+      <div class="md:pt-[4rem]">
+        <img class="sm:block w-10 absolute left-[5%] top-[24%] lg:w-16 lg:top-[19%] absolute" src="/public/LP7.png" alt="">
+        <h6 class="text-[12px] lg:font-bold">Stay connected to</h6>
+        <h5 class="lg:text-5xl text-xl font-bold leading-tight lg:pb-10">Podcasts <br> that inspire you <br> to grow</h5>
+        <p class="lg:text-2xl lg:text-start items-center w-[17rem] text-[8.7px] lg:w-[41rem]">
+          we have the best podcast about spritural talks and daily devotionals
+          that you can always listen to on the go
+        </p>
+      </div>
+      <div class="relative flex text-center justify-center items-center mx-auto pt-[1rem]">
+        <img class="hidden lg:block lg:z-10 absolute lg:w-[20rem] top-[30%] left-[14%]  h-[3rem] w-[45rem] absolute lg:h-[50%] lg:top-[30%] lg:left-[40%]" src="/public/backgroundbordergray.png" alt="">
+        <img class=" z-10 max-w-[90%] relative lg:w-[25rem] md:w-[18rem]" src="/public/LP1.png" alt="">
+        
+        <img class="hidden lg:block absolute z-10 lg:w-[10rem] lg:top-[83%] lg:right-[80%]" src="/public/LP4.png" alt="">
+        <img class="hidden lg:block absolute lg:right-[64%] lg:w-[80%] lg:top-[90%] " src="/public/LP4Background.png" alt="">
+        <img class="hidden lg:block absolute lg:w-32 w-[3rem] left-[70%] top-[70%] lg:left-[70%] z-10 lg:top-[70%]" src="/public/Lp5.png" alt="">
+        
+      </div>
+      <div class="">
+        <img class="hidden sm:block w-10 right-[50%] top-[59%] absolute lg:left-[45%] lg:top-[69%] lg:w-[5%]" src="/public/LP7Background.png" alt="">
+        <img class="hidden sm:block  w-10  right-[50%] top-[59%] lg:left-[45%] lg:w-16 lg:top-[69%] absolute" src="/public/LP7.png" alt="">
+        <img class="hidden sm:block absolute w-[4rem]  left-[55%] top-0 w-[45rem] h-[5rem] lg:w-[10%] lg:top-[25%] lg:right-[30%]" src="/public/LP3.png" alt="">
+        
+      </div>
+      
+    </section>
+
+    <section class="relative max-w-[90%] mx-auto px-[3rem]">
+      <div>
+        <p class="absolute z-10 lg:text-7xl lg:left-[25%] lg:top-[30%] text-white text-center">Join our 24hr podcast</p>
+        <img class="relative" src="/public/podcastbackground.png" alt="">
+      </div>
+    </section>
+
+
+
+      
+    <!-- Hero Section -->
+    <section
+    
+      class="relative  px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 py-8 sm:py-12 md:py-16 lg:py-20 lg:pb-[20%] pb-[60%]"
+      id="sectionAbout"
+    >
+     <!-- Background Image -->
+    <img
+      class="hidden sm:block absolute pt-[1rem] top-0 right-0 w-full h-[160.1vh] sm:h-[122vh] md:h-[199.6vh] lg:h-[66.3vh] xl:h-[94.3vh] z-[-50]"
+      src="/public/imagebackgroundBooks - Copy.png"
+      alt="Background"
+    />
+      <div
+        class="pt-0 flex flex-col lg:flex-row justify-between items-center gap-8 lg:gap-12 relative z-0"
+      >
+        <div class="flex-1 text-center lg:text-left" id="left-child">
+          <h3
+            class="text-4xl sm:text-4xl md:text-5xl lg:text-7xl leading-tight font-bold"
+          >
+            A Book can change <br />
+            your <span class="text-gray-600">life</span>
+          </h3>
+        </div>
+
+        <div
+          class="relative flex-shrink-0 w-full sm:w-80 md:w-96 lg:w-[29rem] h-64 sm:h-72 md:h-80 lg:h-[20rem]"
+        >
+          <img
+            class="absolute w-full h-fll ronded-lg"
+            src="/public/imagebookbackground.png"
+            alt="Book Background"
+          />
+          <img
+            class="absolute top-[30%] sm:top-[20%] md:top-[40%] left-1/2 transform -translate-x-1/2 z-10 w-[90%] sm:w-[80%] md:w-[80%] lg:w-auto sm:h-[110%] md:h-[107%] lg:h-[33.3rem]"
+            src="/public/imageabout13editted.PNG"
+            alt="Featured Book"
+          />
+        </div>
+      </div>
+      <!-- Decorative Elements - Hidden on mobile for cleaner look -->
+     <div class="hi md:block lg:block">
+       <img
+         class="absolute left-[50%] xl:left-[19%] top-[26%] xl:top-[45%] w-16 xl:w-[7rem] opacity-90 md:top-[12%] lg:top-[20%] lg:left-[25%]"
+         src="/public/booklifegreen.png"
+         alt="Green decoration"
+       />
+     </div>
+  
+     <div class="hidden md:block lg:block">
+       <!-- <img
+         class="absolute right-[60%] xl:left-[54rem] top-0 w-16 xl:w-[7rem] opacity-100 md:left-[47%]"
+         src="./public/Bookyellowbackground.png"
+         alt="Yellow decoration"
+       />
+     </div> -->
+  
+     <div class="hidden lg:block">
+       <img
+         class="absolute top-[42%] xl:top-[40%] w-48 xl:w-[25rem] left-[5%] xl:right-[40%] opacity-60 lg:top-[20%]"
+         src="/public/bookcurvesline.png"
+         alt="Curves decoration"
+       />
+     </div>
+  
+     <div class="hidden lg:block">
+       <img
+         class="absolute bottom-[30%] right-[10%] xl:left-[54%] xl:top-[59%] w-32 xl:w-[14rem] opacity-90"
+         src="/public/image14.png"
+         alt="Background book"
+       />
+     </div>
+  
+     <div class="hidden lg:block">
+       <img
+         class="absolute w-16 xl:w-[6rem] right-[69%] top-[40%] xl:top-[44%] opacity-90 md:top-[20%] md:left-[30%] lg:left-[64%]"
+         src="/public/Ellipse 14.png"
+         alt="Ellipse decoration"
+       />
+     </div>
+    </section>
+
+
+    <!-- THIS IS TEHE NEXT SESSION -->
+
+
+
+    <section class="pt-[14rem] m-[4rem]">
+     <div class="flex md:flex-row flex-col lg:justify-around lg:items-center gap-[5rem]">
+      <div>
+        <h1 class="lg:text-7xl text-4xl pb-8 lg:pb-5">About Us</h1>
+        <p class="lg:text-2xl w-34 text-2xl">At faith connect you grow
+          and connect with fellow
+          belivers.</p>
+      </div>
+      <div>
+        <img class="w-[20rem]" src="/public/AboutImage.png" alt="">
+      </div>
+     </div>
+    </section>
+
+
+    <!-- NEXT SESSION -->
+    <section>
+      <div class="flex md:flex-row text-center flex-col lg:justify-around lg:gap-[1rem] items-center">
+        <div class="flex flex-col justify-center items-center">
+          <img class="lg:w-[14rem] w-48" src="/public/aboutmusic.png" alt="">
+          <p>Build meaningful 
+            relationships with 
+            other belivers.</p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <img class="lg:w-[10rem] w-48" src="/public/aboutbooks.png" alt="">
+          <p>Read life-changing 
+            books and strengthen
+            your walk with God</p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <img class="lg:w-[10rem] w-32" src="/public/aboutcalendar.png" alt="">
+          <p>Attend event focused
+            on prayer and 
+            spritural growth </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section
+      class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 py-12 sm:py-16 md:py-20"
+    >
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-8">
+        <div class="flex flex-col text-center sm:text-left">
+          <div class="flex flex-col gap-4">
+            <a class="text-xl sm:text-2xl font-bold" href="">QUICK LINKS</a>
+            <a
+              class="font-bold hover:underline transition-all duration-200"
+              href=""
+              >Podcast</a
+            >
+            <a
+              class="font-bold hover:underline transition-all duration-200"
+              href="faithBooks.html"
+              >Books</a
+            >
+            <a
+              class="font-bold hover:underline transition-all duration-200"
+              href=""
+              >Quotes</a
+            >
+            <a
+              class="font-bold hover:underline transition-all duration-200"
+              href=""
+              >Events</a
+            >
+          </div>
+        </div>
+        <div class="text-center">
+          <img
+            class="w-36 sm:w-32 md:w-[10rem] mx-auto"
+            src="/public/faithconnectLogo.png"
+            alt="Faith Connect Logo"
+          />
+          <span class="flex gap-1 items-center">
+            <img class="w-12" src="/public/callimage.png" alt="">
+            <p>+234 0000011119</p>
+          </span>
+          <span class="flex items-center">
+            <img class="w-12" src="/public/locationimage.png" alt="">
+            <p>Redemption city</p>
+          </span>
+        </div>
+      </div>
+    </section>
+
+     
+
+    
+    
+
+    
+    
+
+
+
+
+  </body>
+</html>

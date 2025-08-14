@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>FaithLandingPt</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -19,12 +19,12 @@
   </head>
   <body class="font-outfit">
     <!-- NAVBAR -->
-     <div class="z-50 relative lg:top-[%] px-4 sm:px-8 md:px-16 lg:px-32 xl:px-60 py-4" id="aboutNav">
+     <div class=" z-50 relative lg:top-[%] px-4 sm:px-8 md:px-16 lg:px-32 xl:px-60 py-4" id="aboutNav">
     <!-- Hidden checkbox for mobile menu toggle -->
     <input type="checkbox" id="mobile-menu-toggle" class="hidden peer" />
     
     <!-- Main navigation bar -->
-    <div class="flex max-w-5xl mx-auto  px-1 justify-between items-center" id="aboutNavContent">
+    <div class="flex max-w-7xl mx-auto px-7 justify-between items-center" id="aboutNavContent">
       <!-- Logo -->
       <div class="flex justify-center sm:justify-start">
         <img
@@ -54,6 +54,7 @@
         </label>
       </div>
     </div>
+    
 
     <!-- Mobile Navigation Menu (appears below the main nav bar) -->
     <div class="md:hidden border-t border-gray-200 hidden peer-checked:block mt-4">
@@ -122,7 +123,7 @@
 
     <!-- First Section -->
     <section class="md:flex lg:max-h-96 lg:min-h-screen">
-      <div class="lg:text-6xl sm:text-5xl lg:container pb-10 text-center sm:text-start max-w-full mx-auto px-4 text-4xl lg:mx-auto lg:py-10">
+      <div class="lg:text-6xl sm:text-center sm:text-5xl lg:container pb-10 text-center sm:text-start max-w-full mx-auto px-4 text-4xl lg:mx-auto lg:py-10">
         <h1 class=" font-bold leading-tight">
           Connecting<br />Believers<br />strengthening<br />Faith
         </h1>
@@ -173,27 +174,71 @@
     </section>
 
     <!-- The second section -->
-     <section class=" pt-[3rem] gap-[1rem]" id="verse">
-      <div class="flex justify-center items-center gap-6">
-        <div class="lg:w-20 lg:h-[2px] w-[22px] h-[2px] bg-black"></div>
-      <h3 class="text-center text-2xl bg-clip-text text-transparent lg:tracking-[1.4rem] bg-gradient-to-r from-[#E74753] to-[#254C9B] leading-tight">VERSE OF THE DAY</h3>
+     
+    <section class="py-8 sm:py-12 md:py-16 lg:py-20 px-4 sm:px-6 md:px-8 lg:px-12" id="verse">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex justify-center items-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 md:mb-10">
+          <div class="w-8 sm:w-12 md:w-16 lg:w-20 h-0.5 bg-black"></div>
+          <h3 class="text-center text-sm sm:text-lg md:text-xl lg:text-2xl bg-clip-text text-transparent tracking-widest sm:tracking-[0.5rem] md:tracking-[1rem] lg:tracking-[1.4rem] bg-gradient-to-r from-[#E74753] to-[#254C9B] font-bold whitespace-nowrap">
+            VERSE OF THE DAY
+          </h3>
+          <div class="w-8 sm:w-12 md:w-16 lg:w-20 h-0.5 bg-black"></div>
+        </div>
+        
+        <!-- Verse text -->
+        <div class="text-center max-w-4xl mx-auto">
+          <p class="text-xs sm:text-base md:text-lg lg:text-2xl leading-relaxed">
+            <span class="font-semibold">John 3:16</span> "For God so loved the world, that he gave his only begotten Son, that whoever believes in him should not perish but have everlasting life."
+          </p>
+        </div>
       </div>
-      <p class="text-center w-[20] text-[10px] flex justify-around  lg:text-2xl pt-[1rem] break-normal">
-        John 3:16 "For God so loved the world, that he gave his only
-       
-      </p>
-      <p class="text-center text-[10px] flex justify-around lg:ml-[2rem] max-w-[90rem] lg:text-2xl break-normal"> begotten Son, that whoever believes in him should not perish 
-        </p>
-        <p class="text-center text-[10px] flex justify-start ml-[2rem] lg:ml-[27rem] max-w-[90rem] lg:text-2xl break-normal">but have everlasting life.</p>
     </section>
 
 
 
-    <section class="w-full pt-[4rem] lg:pt-[6rem] pb-[2rem]">
+
+    <!-- <section class="w-full pt-[4rem] lg:pt-[6rem] pb-[2rem]">
       <div class="w-full overflow-hidden">
         <img class="w-full h-auto object-cover max-h-96 md:max-h-[500px] lg:max-h-[980px]" src="/public/podcast.png" alt="Podcast Hero Image" />
       </div>
+    </section> -->
+
+
+    <section class="md:flex relative text-center lg:text-start lg:justify-between lg:pt-[15rem]  pb-[7rem] px-6 lg:max-w-7xl lg:mx-auto lg:px-5">
+      <div class="md:pt-[4rem]">
+        <img class="sm:block w-10 absolute left-[5%] top-[24%] lg:w-16 lg:top-[19%] absolute" src="/public/LP7.png" alt="">
+        <h6 class="text-[12px] lg:font-bold">Stay connected to</h6>
+        <h5 class="lg:text-5xl text-xl font-bold leading-tight lg:pb-10">Podcasts <br> that inspire you <br> to grow</h5>
+        <p class="lg:text-2xl lg:text-start items-center w-[17rem] text-[8.7px] lg:w-[41rem]">
+          we have the best podcast about spritural talks and daily devotionals
+          that you can always listen to on the go
+        </p>
+      </div>
+      <div class="relative flex text-center justify-center items-center mx-auto pt-[1rem]">
+        <img class="hidden lg:block lg:z-10 absolute lg:w-[20rem] top-[30%] left-[14%]  h-[3rem] w-[45rem] absolute lg:h-[50%] lg:top-[30%] lg:left-[40%]" src="/public/backgroundbordergray.png" alt="">
+        <img class=" z-10 max-w-[90%] relative lg:w-[25rem] md:w-[18rem]" src="/public/LP1.png" alt="">
+        
+        <img class="hidden lg:block absolute z-10 lg:w-[10rem] lg:top-[83%] lg:right-[80%]" src="/public/LP4.png" alt="">
+        <img class="hidden lg:block absolute lg:right-[64%] lg:w-[80%] lg:top-[90%] " src="/public/LP4Background.png" alt="">
+        <img class="hidden lg:block absolute lg:w-32 w-[3rem] left-[70%] top-[70%] lg:left-[70%] z-10 lg:top-[70%]" src="/public/Lp5.png" alt="">
+        
+      </div>
+      <div class="">
+        <img class="hidden sm:block w-10 right-[50%] top-[59%] absolute lg:left-[45%] lg:top-[69%] lg:w-[5%]" src="/public/LP7Background.png" alt="">
+        <img class="hidden sm:block  w-10  right-[50%] top-[59%] lg:left-[45%] lg:w-16 lg:top-[69%] absolute" src="/public/LP7.png" alt="">
+        <img class="hidden sm:block absolute w-[4rem]  left-[55%] top-0 w-[45rem] h-[5rem] lg:w-[10%] lg:top-[25%] lg:right-[30%]" src="/public/LP3.png" alt="">
+        
+      </div>
+      
     </section>
+
+    <section class="relative max-w-[90%] mx-auto px-[3rem]">
+      <div>
+        <p class="absolute z-10 lg:text-7xl lg:left-[25%] lg:top-[30%] text-white text-center">Join our 24hr podcast</p>
+        <img class="relative" src="/public/podcastbackground.png" alt="">
+      </div>
+    </section>
+
 
 
       
